@@ -2,8 +2,8 @@ Documentation
 <details>
 <summary>Services</summary>
 
-* AdminService
-* BanService
+* [AdminService](https://github.com/Extuls/InWork/wiki/AdminService)
+* [BanService](https://github.com/Extuls/InWork/wiki/BanService)
 * CommandService
 * RoleService
 * SettingsService
