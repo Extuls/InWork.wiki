@@ -27,10 +27,10 @@ All ParameterTypes should be surrounded by `:`'s, such as `ParameterTypes = ":pl
 | characters | Gets a list of characters |
 | player | Gets one player |
 | character | Gets one character |
-| filtered_players | Gets a list of players lower than the admin level of the one using the command |
-| filtered_characters | Gets a list of characters lower than the admin level of the one using the command |
-| filtered_player | Gets one player lower than the admin level of the one using the command |
-| filtered_character | Gets one character lower than the admin level of the one using the command |
+| filtered_players | Gets a list of players lower than the admin level of the one using the command. Functions the same as `players` if the place has NegativeCommandEffects on |
+| filtered_characters | Gets a list of characters lower than the admin level of the one using the command. Functions the same as `characters` if the place has NegativeCommandEffects on |
+| filtered_player | Gets one player lower than the admin level of the one using the command. Functions the same as `player` if the place has NegativeCommandEffects on |
+| filtered_character | Gets one character lower than the admin level of the one using the command functions the same as `character` if the place has NegativeCommandEffects on |
 | onoff | Gets 'on' or 'off' from the player's chat and turns it into a boolean. 'on' is true and 'off' is false |
 | number | Gets a number |
 | text | Gets a string of what the player gave as the argument |
