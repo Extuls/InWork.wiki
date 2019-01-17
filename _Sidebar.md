@@ -9,7 +9,7 @@
 \
 [CommandService](https://github.com/Extuls/InWork/wiki/CommandService)
 \
-RoleService
+[RoleService](https://github.com/Extuls/InWork/wiki/RoleService)
 \
 SettingsService
 \
