@@ -7,7 +7,7 @@
 \
 [BanService](https://github.com/Extuls/InWork/wiki/BanService)
 \
-CommandService
+[CommandService](https://github.com/Extuls/InWork/wiki/CommandService)
 \
 RoleService
 \
