@@ -18,4 +18,4 @@ StorageService
 | Miscellaneous |
 | --- |
 
-Types
+[Types and Classes](https://github.com/Extuls/InWork/wiki/Types-and-Classes)
