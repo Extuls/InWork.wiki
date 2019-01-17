@@ -1,6 +1,6 @@
 Documentation
-<details>
-<summary>Services</summary>
+
+Services
 
 * [AdminService](https://github.com/Extuls/InWork/wiki/AdminService)
 * [BanService](https://github.com/Extuls/InWork/wiki/BanService)
@@ -8,7 +8,5 @@ Documentation
 * RoleService
 * SettingsService
 * StorageService
-</details>
 
-___
 Types
