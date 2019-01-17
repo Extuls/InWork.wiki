@@ -6,3 +6,8 @@ This page will give you a rundown of how to utilize CommandService at some point
 
 ### Functions
 
+| Return type | Name | Description |
+| ---: | --- | --- |
+| **Command** | **Create** ( **dictionary** commandOptions ) | Takes a dictionary of command options to create the command with. A link to a reference to help with this will be provided later on |
+| **table** | **GetListOfCommands** ( ) | Returns a list of all commands created through CommandService. Note that these commands are all still in command form, and must be formatted into strings manually. Commands cannot be JSONEncoded, and therefore cannot be saved to data stores, passed over remotes or passed over bindables. |
+| **Command** | **GetCommandByName** ( **str** commandName ) | Returns a command by its `Name` property. If no command is found, this function will return nil. |
