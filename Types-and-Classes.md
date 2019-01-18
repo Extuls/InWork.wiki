@@ -51,4 +51,8 @@ Properties written in *italics* are optional.
 | *FilterFromChatLog* | bool | Indicates whether or not this command will filtered from script's chat log. |
 | *FilterFromCommandLog* | bool | Indicates whether or not this command will be filtered from the script's command log. |
 | Name | string | The name of the command. |
+| ParameterTypes | string | The types of parameters (such as `:players:`) which the command uses. |
 | *Prefix* | string | A one character string defining the command's prefix. This prefix overrides both the default prefix for the place, as well as the player's choice of prefix. |
+| RequiredAdminLevel | int | The admin level required to use the command. |
+| RunFunction | function | The function of the command. |
+| UsageDisplay | string | A custom usage which can be used instead of auto-generated usage for command lists. Example: `UsageDisplay = "command [argument] [argument]"`. Note that prefixes will still be added before this custom usage when displaying command lists. |
