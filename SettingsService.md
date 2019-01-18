@@ -6,4 +6,7 @@ SettingsService is primarily used internally, though is exposed to plugins and s
 
 | Return Type | Name | Function |
 | ---: | --- | --- |
-| **variant** | 
+| **variant** | **GetGlobalSetting** ( **str** settingName ) | Returns the global setting value of the given name. |
+| **nil** | **SetGlobalSetting** ( **str** settingName, **variant** settingValue ) | Sets the given setting to the given value. Note that settings have specific data types they require. A reference will be put here later. |
+| **variant** | **GetPlayerSetting** ( **Player** player, **str** settingName ) | Returns the value of the player's setting for the given name. |
+| **nil** | **SetPlayerSetting** ( **Player** player, **str** settingName, **variant** settingValue ) Sets the given player setting to the given value. Note that settings have specific data types they require. A reference will be put here later. |
