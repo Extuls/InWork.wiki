@@ -15,6 +15,12 @@ BanType can be any of the following strings
 * Temp
 * Timed
 
+### RoleType
+
+RoleType can be any of the following strings.
+* Perm
+* Temp
+
 ### ParameterType
 
 ParameterTypes are used in Commands to signify the data the command is looking for. This saves a lot of work for the developer making commands from having to write more code for each command. For example, if a command's ParameterTypes property is set to `":players:"`, and the command has the usage `"respawn"`, then the internal plugin which runs commands on chat will know that when an admin chats `:respawn bob,billy,joe` that bob, billy, and joe are players to look for and pass in as an argument to the command's function.
