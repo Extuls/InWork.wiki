@@ -11,7 +11,7 @@
 \
 [RoleService](https://github.com/Extuls/InWork/wiki/RoleService)
 \
-SettingsService
+[SettingsService](https://github.com/Extuls/InWork/wiki/SettingsService)
 \
 StorageService
 
