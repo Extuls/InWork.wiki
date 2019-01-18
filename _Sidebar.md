@@ -13,7 +13,7 @@
 \
 [SettingsService](https://github.com/Extuls/InWork/wiki/SettingsService)
 \
-StorageService
+[StorageService](https://github.com/Extuls/InWork/wiki/StorageService)
 
 | Miscellaneous |
 | --- |
