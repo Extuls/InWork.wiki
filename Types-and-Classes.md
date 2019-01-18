@@ -56,3 +56,14 @@ Properties written in *italics* are optional.
 | RequiredAdminLevel | int | The admin level required to use the command. |
 | RunFunction | function | The function of the command. |
 | UsageDisplay | string | A custom usage which can be used instead of auto-generated usage for command lists. Example: `UsageDisplay = "command [argument] [argument]"`. Note that prefixes will still be added before this custom usage when displaying command lists. |
+
+##### Functions
+| Return Type | Name | Function |
+| ---: | --- | --- |
+| **bool** | **HasRole** ( **str** roleName ) | Returns whether or not the command gives access to the given role. |
+| **nil** | **AddRoles** ( **str** roleName, ... ) | Adds the given roles to the command's role access list. |
+| **nil** | **RemoveRoles** ( **str** roleName, ... ) | Removes the given roles from the command's role access list. |
+| **bool** | **HasUsage** ( **str** usageName ) | Returns whether or not the command has the given usage. |
+| **nil** | **AddUsage** ( **str** usageName, ... ) | Adds the given usage to the command's usage. |
+| **nil** | **RemoveUsage** ( **str** usageName, ... ) | Removes the given usage from the command's usage. |
+| **nil** | **Run** ( ... ) | Runs the command. It is not recommended to use this function directly unless you are well informed of how the script runs commands' RunFunctions, and know what arguments the command requires. |
