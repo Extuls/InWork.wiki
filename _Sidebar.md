@@ -15,6 +15,13 @@
 \
 [StorageService](https://github.com/Extuls/InWork/wiki/StorageService)
 
+
+| Tutorials |
+| --- |
+
+[How to make commands]
+
+
 | Miscellaneous |
 | --- |
 
