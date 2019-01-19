@@ -1,0 +1,1 @@
+This tutorial will walk you through the steps of making commands in this service. With the tools provided, making commands is very simple.
