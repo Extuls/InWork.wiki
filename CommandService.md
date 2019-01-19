@@ -13,3 +13,4 @@ This page will give you a rundown of how to utilize CommandService at some point
 | **Command** | **GetCommandByName** ( **str** commandName ) | Returns a command by its `Name` property. If no command is found, this function will return nil. |
 | **Command** | **GetCommandByUsage** ( **str** commandUsage ) | Returns the first command registered which currently has the given command usage. If no command is found, this function will return nil. |
 | **Command** | **GetCommandWithConditions** ( **dictionary** conditions ) | This function is very useful for getting a command which can be used by a specific player. A link to a reference to help with this will be provided later on. |
+| **bool**, **table** | **GetArgumentsForParameters** ( **Player** player, **string** parameterTypes, **string** argumentText ) | Returns the success of the function and a table of arguments for giving to a command based on its parameter types. |
