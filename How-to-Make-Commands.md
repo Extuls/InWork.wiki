@@ -11,3 +11,19 @@ local Suite = require(SuiteId)() --Requiring the suite returns a function that n
 local CommandService = Suite:GetService("CommandService")
 ```
 
+## Setting up our command for creation
+
+Commands have several properties which can be found on the [Types and Classes](https://github.com/Extuls/InWork/wiki/Types-and-Classes) page. Setting these properties is done when the command is created. To decide the properties, you must make a dictionary in which the indexes are the names of the properties. The properties which we will be focusing on for our kill command are `Name`, `ParameterTypes`, `RequiredAdminLevel` and `RunFunction`.
+
+Some of this from here should be self explanatory, so let's set up our properties. We want our kill command to only be usable by admins, but all admins, so the admin level will be 1.
+
+```lua
+--Setting up the properties of our kill command in a dictionary.
+local KillCommandProperties = {}
+KillCommandProperties.Name = "Kill"
+KillCommandProperties.RequiredAdminLevel = 1
+```
+
+The next two properties are more complex to understand than those two, so let's walk through them one at a time.
+
+First we want to look at ParameterTypes. This property effects what type of data is given to the function of the command when a player chats. By setting these parameter types, the script will know on its own what it is looking for, and what to pass in. A table of parameter types can be found on the [Types and Classes] page.
