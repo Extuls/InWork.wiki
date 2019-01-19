@@ -19,7 +19,7 @@
 | Tutorials |
 | --- |
 
-[How to make commands]
+[How to make commands](https://github.com/Extuls/InWork/wiki/How-to-Make-Commands)
 
 
 | Miscellaneous |
