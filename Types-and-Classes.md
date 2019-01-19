@@ -40,7 +40,7 @@ All ParameterTypes should be surrounded by `:`'s, such as `ParameterTypes = ":pl
 | onoff | Gets 'on' or 'off' from the player's chat and turns it into a boolean. 'on' is true and 'off' is false |
 | number | Gets a number |
 | text | Gets a string of what the player gave as the argument |
-| color | Gets a Color3 |
+| ~~color~~ | ~~Gets a Color3~~ This parameter type will be added in the future. |
 
 
 # Classes
