@@ -17,7 +17,7 @@ SettingsService is primarily used internally, though is exposed to plugins and s
 
 | Name | Type | Default | Effect |
 | --- | --- | --- | --- |
-| CommandConsoleEnabledForNonAdmins | bool | false | Determines whether or not non-admins can use the command console. |
+| RubyUIEnabledForNonAdmins | bool | false | Determines whether or not non-admins can open certain areas of the Ruby UI. The areas this setting effects are: Command console, settings window |
 | NegativeCommandEffects | bool | false | When enabled, admins may use commands with negative effects on other admins of their level or higher. |
 
 ### Player Settings
